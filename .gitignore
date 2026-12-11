@@ -1,0 +1,29 @@
+# Build output
+client/build/
+server/build/
+client-android/build/
+
+# Compiled binaries
+client/airhockey-client
+server/airhockey-server
+
+# Android artifacts
+client-android/airhockey.apk
+client-android/airhockey.apk.idsig
+client-android/debug.keystore
+
+# Object files and dependency files
+*.o
+*.d
+
+# Keep vendored raylib static libraries in client-android/third_party/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+compile_commands.json
